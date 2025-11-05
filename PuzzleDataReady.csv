@@ -1,0 +1,68 @@
+Student ID,"Give a short verbal description of the puzzle. (E.g. ""cute cats"", ""Barbie"", ""Castle Neuschwanstein"" etc.)","Did you finish the puzzle? (If there ere missing pieces, but you finished everything else, choose ""yes"".)",Number of puzzle pieces,"Total time for the puzzle (in minutes)
+If you worked in a group, just record the amount of time you spent on it.",1 = alone/ 2=group
+97,Cats,Yes,49,4,1
+97,Dogs,Yes,49,4,1
+97,Horses,Yes,49,5,1
+72,Hungry cats,Yes,49,8,1
+72,Hungry cats,Yes,49,8,1
+72,Hungry cats,Yes,49,7,1
+72,Hungry dogs,Yes,49,9,1
+72,Hungry dogs,Yes,49,6,1
+72,Hungry dogs,Yes,49,5,1
+72,Hungry horses,Yes,49,10,1
+72,Hungry horses,Yes,49,8,1
+72,Hungry horses,Yes,49,7,1
+52,Construction Crowd,Yes,60,11,1
+44,Unicorn,Yes,60,6,1
+35,Princess and Horse,Yes,60,7,1
+23,Dragon puzzle,Yes,77,37,1
+97,Ladybugs,Yes,100,13,1
+97,Space,Yes,100,11,1
+35,"Melissa and Doug, Solar System",Yes,100,13,1
+35,"Ravensburger, Outer Space",Yes,100,14,1
+96,Bob Ross,Yes,100,71,1
+96,Bob Ross ,Yes,100,67,1
+96,Bob Ross 2,Yes,100,53,1
+72,Solar System,Yes,100,27,1
+72,Solar System,Yes,100,25,1
+72,Solar System,Yes,100,18,1
+72,Space Shuttle,Yes,100,26,1
+72,Space Shuttle,Yes,100,21,1
+18,Unicorns grazing in the fall time,Yes,100,15,1
+18,Unicorns grazing infront of a castle,Yes,100,12,1
+44,Space Shuttle,Yes,100,16,1
+44,planets and sun,Yes,100,17,1
+35,Ravensburger 3x49,Yes,147,14,1
+52,Batman vs Joker,Yes,150,81,1
+33,Batman vs Joker,Yes,150,47,1
+18,Batman,Yes,150,48,1
+97,Puppies,Yes,300,89,1
+97,Ladybugs,Yes,300,51,1
+35,Ladybugs,Yes,300,86,1
+12,Golden Girls,Yes,300,96,1
+33,Ladybugs,Yes,300,140,1
+52,Frogs,Yes,300,155,1
+18,Dragon and lady ,Yes,300,190,1
+33,Frogs,Yes,300,127,1
+97,Colorful ladybugs,Yes,300,145,1
+97,dogs in grass,Yes,300,147,1
+23,Colorful Frogs,Yes,300,116,1
+18,Bugs,Yes,300,92,1
+89,Horses,Yes,500,210,1
+40,Colored Pencils,Yes,500,321,1
+35,Colored Pencils,Yes,500,119,1
+35,Best of Seattle,Yes,500,143,1
+88,Port City,Yes,500,182,1
+48,Victorian House with a man and his cat.,Yes,500,282,1
+63,Stranger things,Yes,500,235,1
+44,Colored Pencils,Yes,500,177,1
+23,Teddy bears,Yes,511,273,1
+71,Dogs in a Park,Yes,547,497,1
+35,Ravensburger Barbie,Yes,1000,345,1
+80,Barbie,No,1000,540,1
+58,Nature camping,Yes,1000,345,1
+80,Animal Vet Clinic,Yes,100,12,2
+80,Coca Cola Farm,Yes,50,103,2
+80,Grand Teton,Yes,500,127,2
+91,Seattle,Yes,500,180,2
+26,Washington/Seattle,Yes,500,180,2
